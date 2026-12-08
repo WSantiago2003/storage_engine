@@ -13,3 +13,6 @@ tmp-*/
 out*.jsonl
 *.jsonl
 gen_*.py
+
+*.jsonl
+gen_*.py
