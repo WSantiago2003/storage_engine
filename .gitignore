@@ -11,3 +11,5 @@ tmp-*/
 *-out.jsonl
 *-results.jsonl
 out*.jsonl
+*.jsonl
+gen_*.py
