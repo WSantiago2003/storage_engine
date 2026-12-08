@@ -5,6 +5,11 @@ Mecanismo de armazenamento persistente do tipo **chave-valor** (`uint64` → val
 O engine guarda, recupera e remove dados em arquivos binários criados e controlados pelo próprio grupo, e continua funcional depois de ser encerrado e iniciado novamente. Ele não mantém o dataset inteiro em RAM: apenas um pequeno buffer de índice fica em memória, e todo o resto é lido do disco sob demanda.
 
 ---
+## Link GitHub 
+
+https://github.com/WSantiago2003/storage_engine
+
+---
 
 ## Integrantes do grupo
 
